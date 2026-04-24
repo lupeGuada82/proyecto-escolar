@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mi primera web</title>
+
+  <style>
+    body {
+      font-family: Arial;
+      background-color: #f0f0f0;
+      text-align: center;
+    }
+
+    h1 {
+      color: blue;
+    }
+
+    .caja {
+      background: white;
+      margin: 20px auto;
+      padding: 20px;
+      width: 300px;
+      border-radius: 10px;
+    }
+
+    button {
+      padding: 10px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Hola 👋</h1>
+
+  <div class="caja">
+    <p>Mi nombre es Felipe</p>
+    <p>Esta es mi primera página web</p>
+
+    <button onclick="saludar()">Hacer click</button>
+  </div>
+
+  <script>
+    function saludar() {
+      alert("¡Hola! Estoy aprendiendo a programar 😎");
+    }
+  </script>
+
+</body>
+</html>
